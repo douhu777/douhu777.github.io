@@ -1,0 +1,17 @@
+# Add another list item here to display another paper or photograph.
+- title: "A Multi-Step Deposition Strategy for β-SiC Coatings on Cf/C Composites: Achieving Breakthrough Oxidation Resistance and Mechanical Properties"
+  journal: "Advanced Science"
+  image: "/images/research/beta-sic-coatings.png"
+  alt: "Graphical overview of aerospace thermal protection, multi-step SiC deposition with sample rotation, and oxidation time versus mass loss."
+  paper_url: "https://doi.org/10.1002/advs.202517256"
+  summary: "Multi-step deposition of β-SiC coatings for oxidation protection of carbon-fiber-reinforced carbon composites."
+  topics:
+    - "Ceramic coatings"
+    - "C/C composites"
+  details:
+    - heading: "Application"
+      text: "An oxygen barrier for carbon-based composites exposed to extreme aerospace environments."
+    - heading: "Deposition strategy"
+      text: "Successive deposition layers are combined with sample rotation between cycles, as illustrated in the supplied figure."
+    - heading: "Performance overview"
+      text: "The figure compares oxidation time and mass loss across SiC coating systems, alongside photographs during and after testing."

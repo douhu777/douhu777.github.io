@@ -1,0 +1,34 @@
+<aside class="research-highlights" aria-labelledby="research-highlights-title">
+  <header class="research-highlights__header">
+    <p class="research-highlights__eyebrow">SELECTED WORK</p>
+    <h2 id="research-highlights-title">Research Highlights</h2>
+    <p id="research-highlights-help">Scroll to explore · Select an image to enlarge</p>
+  </header>
+  <div class="research-highlights__scroll" tabindex="0" role="region" aria-label="Representative research and images" aria-describedby="research-highlights-help">
+    {% for work in site.data.research_highlights %}
+    <article class="research-highlight">
+      <a class="research-highlight__image" href="{{ work.image | relative_url }}" data-research-image aria-label="Enlarge figure: {{ work.title | escape }}">
+        <img src="{{ work.image | relative_url }}" alt="{{ work.alt | escape }}" loading="lazy" decoding="async">
+        <span>View full image</span>
+      </a>
+      <div class="research-highlight__body">
+        {% if work.journal %}<p class="research-highlight__journal">{{ work.journal | escape }}</p>{% endif %}
+        <h3>{% if work.paper_url %}<a href="{{ work.paper_url | escape }}">{{ work.title | escape }}</a>{% else %}{{ work.title | escape }}{% endif %}</h3>
+        {% if work.topics %}<ul class="research-highlight__topics" aria-label="Research topics">{% for topic in work.topics %}<li>{{ topic | escape }}</li>{% endfor %}</ul>{% endif %}
+        {% if work.summary %}<p>{{ work.summary | escape }}</p>{% endif %}
+        {% for detail in work.details %}
+        <section class="research-highlight__detail">
+          <h4>{{ detail.heading | escape }}</h4>
+          <p>{{ detail.text | escape }}</p>
+        </section>
+        {% endfor %}
+        {% if work.paper_url %}<a class="research-highlight__paper" href="{{ work.paper_url | escape }}">Read paper</a>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</aside>
+<dialog class="research-image-dialog" aria-label="Research figure viewer">
+  <button type="button" class="research-image-dialog__close" autofocus>Close image</button>
+  <img alt="">
+</dialog>

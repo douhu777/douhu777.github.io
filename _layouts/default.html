@@ -14,7 +14,7 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    <div id="main" role="main">
+    <div id="main" role="main"{% if page.research_highlights %} class="has-research-highlights"{% endif %}>
       {% include sidebar.html %}
     
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
@@ -25,9 +25,15 @@ layout: compress
           </section>
         </div>
       </article>
+      {% if page.research_highlights %}
+        {% include research-highlights.html %}
+      {% endif %}
     </div>
 
     {% include scripts.html %}
+    {% if page.research_highlights %}
+      <script src="{{ '/assets/js/research-highlights.js' | relative_url }}" defer></script>
+    {% endif %}
 
   </body>
 </html>
