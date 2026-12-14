@@ -1,6 +1,6 @@
 
 
-Statement: The template used for this project is from [https://github.com/RayeRen/rayeren.github.io](https://github.com/RayeRen/rayeren.github.io) and hudou95 (CUC).
+Statement: The template used for this project is from [https://github.com/RayeRen/rayeren.github.io](https://github.com/RayeRen/rayeren.github.io)
 
 
 Some examples:
